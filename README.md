@@ -13,7 +13,7 @@ Graduate Associate at SS&C Technologies, working on AI operations analysis and p
 | Project | What it does |
 | --- | --- |
 | [Operations Copilot](https://github.com/zoe-lan/ops-copilot/blob/main/README.md) | Reads incoming client emails, classifies each request, drafts a cited reply from approved policy and checks it for compliance. Routes requests it cannot answer to the right team or opens an IT ticket. |
-| [AI Use Case Risk Assessment](https://github.com/zoe-lan/ai-risk-assessment/blob/main/README.md) | Rates AI use cases against the MAS Guidelines on AI Risk Management, maps the required controls and shows which use cases are ready to launch. [Live tool](https://zoe-lan.github.io/ai-risk-assessment/web/) |
+| [AI Risk Assessment](https://github.com/zoe-lan/ai-risk-assessment/blob/main/README.md) | Rates AI use cases against the MAS Guidelines on AI Risk Management, maps the required controls and shows which use cases are ready to launch. [Live tool](https://zoe-lan.github.io/ai-risk-assessment/web/) |
 
 
 **Tools used:** Python, JavaScript, Azure OpenAI (GPT-4o), RAG (Chroma, BM25), scikit-learn, FastAPI, Office.js, Streamlit, Plotly, GitHub Actions.
