@@ -17,7 +17,7 @@ Graduate Associate at SS&C Technologies, working on AI operations analysis and p
 | [AI Risk Assessment](https://github.com/zoe-lan/ai-risk-assessment/blob/main/README.md) | Rates AI use cases against the MAS Guidelines on AI Risk Management, maps the required controls and shows which use cases are ready to launch. [Live tool](https://zoe-lan.github.io/ai-risk-assessment/web/) |
 
 
-**Tools used:** Python, JavaScript, SQL, pandas, Flask, PostgreSQL, Docker, Playwright, Azure OpenAI (GPT-4o), RAG (Chroma, BM25), scikit-learn, FastAPI, Office.js, Streamlit, Plotly, GitHub Actions.
+**Tools used:** Python, JavaScript, SQL, pandas, Flask, PostgreSQL, Docker, Playwright, Azure OpenAI (GPT-4o), RAG (Chroma, BM25), scikit-learn, FastAPI, Office.js, Streamlit, Plotly.
 
 ## Other work
 
