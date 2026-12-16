@@ -19,7 +19,11 @@ Graduate Associate at SS&C Technologies, working on AI operations analysis and p
 
 **Tools used:** Python, JavaScript, SQL, pandas, Flask, PostgreSQL, Docker, Playwright, Azure OpenAI, RAG (Chroma, BM25), scikit-learn, FastAPI, Office.js, Streamlit, Plotly.
 
-## Other work
+## Other projects
+
+- [Retention analyst](https://github.com/zoe-lan/telco-retention-agent) — churn prediction, retention offer economics and an LLM analyst that answers questions through read-only tools. [Open demo](https://telco-retention-agent.onrender.com)
+
+## Background
 
 - **Foyoo, AI Product Manager Project (Mar – Jun 2026)** — Supported workflow analysis, business coordination and feature discussions across Kakis AI, UUTravel and Koufu.
 - **Columbia Graduate Consulting Club** — Project Lead, Data Analytics.
