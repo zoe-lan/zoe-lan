@@ -6,7 +6,8 @@ MS in Operations Research, Columbia University · New York, USA
 BSc in Systems Engineering and Design (Honours), SUTD · Singapore  
 [LinkedIn](https://www.linkedin.com/in/lanzoe)
 
-Graduate Associate at SS&C Technologies, working on AI operations analysis and process improvement. Open to opportunities across AI solutions, implementation, product and analytics in Singapore.
+Graduate Associate at SS&C Technologies, working on AI operations analysis and process improvement. 
+Open to opportunities across AI solutions, implementation, product and analytics in Singapore.
 
 ## Selected projects
 
