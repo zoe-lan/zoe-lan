@@ -15,7 +15,7 @@ Open to opportunities across AI solutions, implementation, product and analytics
 | --- | --- |
 | [Payment Reconciliation](https://github.com/zoe-lan/payment-reconciliation/blob/main/README.md) | Matches daily fund subscriptions and redemptions to the bank statement, routes exceptions to a maker-checker review and produces daily reports. |
 | [Operations Copilot](https://github.com/zoe-lan/ops-copilot/blob/main/README.md) | Reads incoming client emails, classifies each request, drafts a cited reply. |
-| [Ticket Router](https://github.com/zoe-lan/ticket-router/blob/main/README.md) | Assigns each support ticket to the right technical support engineer. Uncertain tickets go to an AI agent that investigates and proposes an assignment for a human to approve. |
+| [Ticket Router](https://github.com/zoe-lan/ticket-router/blob/main/README.md) | Assigns each support ticket to the right technical support engineer. Uncertain tickets go to an AI agent for investigation and approval. |
 | [AI Risk Assessment](https://github.com/zoe-lan/ai-risk-assessment/blob/main/README.md) | Rates AI use cases against the MAS Guidelines on AI Risk Management, maps the required controls and shows which use cases are ready to launch. [Live tool](https://zoe-lan.github.io/ai-risk-assessment/web/) |
 
 
