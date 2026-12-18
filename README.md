@@ -21,7 +21,7 @@ Graduate Associate at SS&C Technologies, working on AI operations analysis and p
 
 ## Other projects
 
-- [Retention analyst](https://github.com/zoe-lan/telco-retention-agent) — churn prediction, retention offer economics and an LLM analyst that answers questions through read-only tools. [Open demo](https://telco-retention-agent.onrender.com)
+- [Retention analyst](https://github.com/zoe-lan/telco-retention-agent/blob/main/README.md) — churn prediction, retention offer economics and an LLM analyst that answers questions through read-only tools. [Open demo](https://telco-retention-agent.onrender.com)
 
 ## Background
 
